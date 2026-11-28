@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-28",
+  "updated": "2026-11-28",
   "languages": {
     "en": [
       {
@@ -13,23 +13,23 @@
       },
       {
         "title": "Your API key",
-        "body": "Your API key is stored only on this device, in the app’s private storage, and is left out of backups and device transfers. It is sent only to the official Guild Wars 2 API (api.guildwars2.com), to read the account information its permissions allow. It is never sent to the developer or anyone else. Remove the account in the app to delete the key, and revoke it at any time at account.arena.net."
+        "body": "Your API key is stored only on this device, in the app’s private storage, and is left out of Android’s automatic backups and device transfers. It is sent only to the official Guild Wars 2 API (api.guildwars2.com), to read the account information its permissions allow, and never to the developer or anyone else. When you choose Settings > Your data > Export, the file you save includes your accounts with their keys, so you can move them to another phone: keep that file private. Remove the account in the app to delete the key, and revoke it at any time at account.arena.net."
       },
       {
         "title": "What the app collects",
-        "body": "Nothing. There is no sign-up, no analytics, no advertising, no tracking and no crash reporting. Your watchlists, goals, settings and pictures stay on this device and are deleted when you uninstall the app."
+        "body": "Nothing. There is no sign-up, no analytics, no advertising, no tracking and no crash reporting. Your watchlists, goals, settings and pictures stay on this device and are deleted when you uninstall the app, unless you export them yourself to a file you keep."
       },
       {
         "title": "Services the app connects to",
-        "body": "Only ArenaNet’s own services (the Guild Wars 2 API, and its image and map-tile servers) and the official Guild Wars 2 Wiki, for pictures and some game data. As with any website, these services see your device’s IP address when the app contacts them, under their own privacy policies."
+        "body": "ArenaNet’s own services (the Guild Wars 2 API, its image and map-tile servers, and guildwars2.com for the official news); the official Guild Wars 2 Wiki, for pictures and some game data; the app’s own data host (companionforgw2-live.foundy.works) and website (companionforgw2.foundy.works), for updated game data such as events, guides and the Gem Store list, read without sending anything about you; GitHub Pages (dewabuanam.github.io), for this policy; and Google’s ML Kit download servers, only when you turn on translation, to fetch the language models that then translate on the device. As with any website, these services see your device’s IP address when the app contacts them, under their own privacy policies."
       },
       {
         "title": "Permissions",
-        "body": "Internet, to reach the services above. Camera, only while you scan an API key’s QR code: the scan happens on the device and the image is not kept or sent anywhere. Notifications, exact alarms and full-screen alerts, for the reminders and event alarms you turn on. Starting at boot, to set your reminders again after a restart. Pictures you choose for an avatar or a character are copied into the app’s private storage, and a scene is saved to your gallery only when you export it."
+        "body": "Internet, to reach the services above. Camera, only while you scan an API key’s QR code: the scan happens on the device and the image is not kept or sent anywhere. Notifications, for the reminders and event alarms you turn on: exact alarms and full-screen alerts on Android, scheduled notifications on iPhone. On Android, starting at boot, to set your reminders again after a restart. Pictures you choose for an avatar or a character are copied into the app’s private storage, and a scene is saved to your gallery only when you export it."
       },
       {
         "title": "Support purchase",
-        "body": "The optional one-time support purchase is handled entirely by Google Play. The developer never sees your payment details: the app only learns whether the purchase is owned, to unlock the supporters’ themes."
+        "body": "The optional one-time support purchase is handled entirely by Google Play on Android or the App Store on iPhone. The developer never sees your payment details: the app only learns whether the purchase is owned, to unlock the supporters’ themes."
       },
       {
         "title": "Children",
@@ -52,23 +52,23 @@
       },
       {
         "title": "Dein API-Schlüssel",
-        "body": "Dein API-Schlüssel wird nur auf diesem Gerät im privaten Speicher der App abgelegt und ist von Sicherungen und Geräteübertragungen ausgenommen. Er wird nur an die offizielle Guild-Wars-2-API (api.guildwars2.com) gesendet, um die Kontodaten zu lesen, die seine Berechtigungen erlauben. Er wird nie an den Entwickler oder sonst jemanden gesendet. Entferne das Konto in der App, um den Schlüssel zu löschen, und widerrufe ihn jederzeit unter account.arena.net."
+        "body": "Dein API-Schlüssel wird nur auf diesem Gerät im privaten Speicher der App gespeichert und ist von Androids automatischen Sicherungen und Geräteübertragungen ausgenommen. Er wird nur an die offizielle Guild Wars 2 API (api.guildwars2.com) gesendet, um die Kontoinformationen zu lesen, die seine Berechtigungen erlauben, und nie an den Entwickler oder sonst jemanden. Wenn du Einstellungen > Deine Daten > Exportieren wählst, enthält die gespeicherte Datei deine Konten mit ihren Schlüsseln, damit du sie auf ein anderes Handy mitnehmen kannst: Bewahre diese Datei privat auf. Entferne das Konto in der App, um den Schlüssel zu löschen, und widerrufe ihn jederzeit unter account.arena.net."
       },
       {
         "title": "Was die App erfasst",
-        "body": "Nichts. Es gibt keine Registrierung, keine Analyse, keine Werbung, kein Tracking und keine Absturzberichte. Deine Beobachtungslisten, Ziele, Einstellungen und Bilder bleiben auf diesem Gerät und werden beim Deinstallieren der App gelöscht."
+        "body": "Nichts. Es gibt keine Anmeldung, keine Analysen, keine Werbung, kein Tracking und keine Absturzberichte. Deine Beobachtungslisten, Ziele, Einstellungen und Bilder bleiben auf diesem Gerät und werden beim Deinstallieren der App gelöscht, außer du exportierst sie selbst in eine Datei, die du behältst."
       },
       {
         "title": "Dienste, mit denen die App sich verbindet",
-        "body": "Nur die eigenen Dienste von ArenaNet (die Guild-Wars-2-API sowie deren Bild- und Kartenkachel-Server) und das offizielle Guild-Wars-2-Wiki, für Bilder und einige Spieldaten. Wie bei jeder Website sehen diese Dienste die IP-Adresse deines Geräts, wenn die App sie aufruft, gemäß ihren eigenen Datenschutzrichtlinien."
+        "body": "Die eigenen Dienste von ArenaNet (die Guild Wars 2 API, ihre Bild- und Kartenkachel-Server und guildwars2.com für die offiziellen Neuigkeiten); das offizielle Guild Wars 2 Wiki für Bilder und einige Spieldaten; der eigene Datenserver der App (companionforgw2-live.foundy.works) und ihre Website (companionforgw2.foundy.works) für aktualisierte Spieldaten wie Events, Guides und die Edelsteinshop-Liste, abgerufen, ohne etwas über dich zu senden; GitHub Pages (dewabuanam.github.io) für diese Richtlinie; und Googles ML-Kit-Downloadserver, nur wenn du die Übersetzung einschaltest, um die Sprachmodelle zu laden, die dann auf dem Gerät übersetzen. Wie bei jeder Website sehen diese Dienste die IP-Adresse deines Geräts, wenn die App sie kontaktiert, gemäß ihren eigenen Datenschutzrichtlinien."
       },
       {
         "title": "Berechtigungen",
-        "body": "Internet, um die oben genannten Dienste zu erreichen. Kamera, nur während du den QR-Code eines API-Schlüssels scannst: Der Scan erfolgt auf dem Gerät, und das Bild wird weder gespeichert noch gesendet. Benachrichtigungen, exakte Wecker und Vollbildhinweise, für die Erinnerungen und Event-Wecker, die du einschaltest. Start beim Hochfahren, um deine Erinnerungen nach einem Neustart erneut zu stellen. Bilder, die du für einen Avatar oder Charakter wählst, werden in den privaten Speicher der App kopiert, und eine Szene wird nur beim Exportieren in deiner Galerie gespeichert."
+        "body": "Internet, um die oben genannten Dienste zu erreichen. Kamera, nur während du den QR-Code eines API-Schlüssels scannst: Der Scan erfolgt auf dem Gerät, und das Bild wird weder gespeichert noch gesendet. Benachrichtigungen, für die Erinnerungen und Event-Wecker, die du einschaltest: exakte Wecker und Vollbildhinweise auf Android, geplante Benachrichtigungen auf dem iPhone. Auf Android Start beim Hochfahren, um deine Erinnerungen nach einem Neustart erneut zu stellen. Bilder, die du für einen Avatar oder Charakter wählst, werden in den privaten Speicher der App kopiert, und eine Szene wird nur beim Exportieren in deiner Galerie gespeichert."
       },
       {
         "title": "Unterstützungskauf",
-        "body": "Der optionale einmalige Unterstützungskauf wird vollständig über Google Play abgewickelt. Der Entwickler sieht deine Zahlungsdaten nie: Die App erfährt nur, ob der Kauf besteht, um die Unterstützer-Themen freizuschalten."
+        "body": "Der optionale einmalige Unterstützungskauf wird vollständig über Google Play auf Android oder den App Store auf dem iPhone abgewickelt. Der Entwickler sieht deine Zahlungsdaten nie: Die App erfährt nur, ob der Kauf besteht, um die Unterstützer-Themen freizuschalten."
       },
       {
         "title": "Kinder",
@@ -91,23 +91,23 @@
       },
       {
         "title": "Votre clé d’API",
-        "body": "Votre clé d’API est stockée uniquement sur cet appareil, dans l’espace privé de l’application, et elle est exclue des sauvegardes et des transferts d’appareil. Elle n’est envoyée qu’à l’API officielle de Guild Wars 2 (api.guildwars2.com), pour lire les données de compte que ses autorisations permettent. Elle n’est jamais envoyée au développeur ni à personne d’autre. Retirez le compte dans l’application pour supprimer la clé, et révoquez-la à tout moment sur account.arena.net."
+        "body": "Votre clé d’API est conservée uniquement sur cet appareil, dans l’espace privé de l’application, et elle est exclue des sauvegardes automatiques d’Android et des transferts d’appareil. Elle n’est envoyée qu’à l’API officielle de Guild Wars 2 (api.guildwars2.com), pour lire les informations de compte que ses autorisations permettent, et jamais au développeur ni à personne d’autre. Quand vous choisissez Réglages > Vos données > Exporter, le fichier enregistré contient vos comptes avec leurs clés, pour les emporter sur un autre téléphone : gardez ce fichier privé. Supprimez le compte dans l’application pour effacer la clé, et révoquez-la à tout moment sur account.arena.net."
       },
       {
         "title": "Ce que l’application collecte",
-        "body": "Rien. Il n’y a ni inscription, ni statistiques d’utilisation, ni publicité, ni pistage, ni rapports de plantage. Vos listes de suivi, objectifs, réglages et images restent sur cet appareil et sont supprimés quand vous désinstallez l’application."
+        "body": "Rien. Pas d’inscription, pas d’analyses, pas de publicité, pas de suivi et pas de rapports de plantage. Vos listes de suivi, objectifs, réglages et images restent sur cet appareil et sont supprimés quand vous désinstallez l’application, sauf si vous les exportez vous-même dans un fichier que vous gardez."
       },
       {
         "title": "Services auxquels l’application se connecte",
-        "body": "Uniquement les services d’ArenaNet (l’API de Guild Wars 2 et ses serveurs d’images et de tuiles de carte) et le wiki officiel de Guild Wars 2, pour des images et certaines données du jeu. Comme pour tout site web, ces services voient l’adresse IP de votre appareil quand l’application les contacte, selon leurs propres politiques de confidentialité."
+        "body": "Les services d’ArenaNet (l’API de Guild Wars 2, ses serveurs d’images et de tuiles de carte, et guildwars2.com pour les actualités officielles) ; le wiki officiel de Guild Wars 2, pour des images et certaines données du jeu ; le serveur de données de l’application (companionforgw2-live.foundy.works) et son site (companionforgw2.foundy.works), pour des données de jeu à jour comme les événements, les guides et la liste de la boutique aux gemmes, lues sans rien envoyer sur vous ; GitHub Pages (dewabuanam.github.io), pour cette politique ; et les serveurs de téléchargement ML Kit de Google, seulement si vous activez la traduction, pour obtenir les modèles de langue qui traduisent ensuite sur l’appareil. Comme tout site web, ces services voient l’adresse IP de votre appareil quand l’application les contacte, selon leurs propres politiques de confidentialité."
       },
       {
         "title": "Autorisations",
-        "body": "Internet, pour joindre les services ci-dessus. Caméra, uniquement pendant que vous scannez le QR code d’une clé d’API : l’analyse se fait sur l’appareil et l’image n’est ni conservée ni envoyée. Notifications, alarmes exactes et alertes plein écran, pour les rappels et alarmes d’événements que vous activez. Lancement au démarrage, pour reprogrammer vos rappels après un redémarrage. Les images choisies pour un avatar ou un personnage sont copiées dans l’espace privé de l’application, et une scène n’est enregistrée dans votre galerie que lorsque vous l’exportez."
+        "body": "Internet, pour joindre les services ci-dessus. Caméra, uniquement pendant que vous scannez le QR code d’une clé d’API : l’analyse se fait sur l’appareil et l’image n’est ni conservée ni envoyée. Notifications, pour les rappels et alarmes d’événements que vous activez : alarmes exactes et alertes plein écran sur Android, notifications programmées sur iPhone. Sur Android, lancement au démarrage, pour reprogrammer vos rappels après un redémarrage. Les images choisies pour un avatar ou un personnage sont copiées dans l’espace privé de l’application, et une scène n’est enregistrée dans votre galerie que lorsque vous l’exportez."
       },
       {
         "title": "Achat de soutien",
-        "body": "L’achat de soutien unique et facultatif est entièrement géré par Google Play. Le développeur ne voit jamais vos informations de paiement : l’application sait seulement si l’achat est possédé, pour débloquer les thèmes des soutiens."
+        "body": "L’achat de soutien unique et facultatif est entièrement géré par Google Play sur Android ou par l’App Store sur iPhone. Le développeur ne voit jamais vos informations de paiement : l’application sait seulement si l’achat est possédé, pour débloquer les thèmes des soutiens."
       },
       {
         "title": "Enfants",
@@ -130,23 +130,23 @@
       },
       {
         "title": "Tu clave de API",
-        "body": "Tu clave de API se guarda solo en este dispositivo, en el almacenamiento privado de la app, y queda fuera de las copias de seguridad y transferencias. Solo se envía a la API oficial de Guild Wars 2 (api.guildwars2.com) para leer los datos de la cuenta que permiten sus permisos. Nunca se envía al desarrollador ni a nadie más. Quita la cuenta en la app para borrar la clave, y revócala cuando quieras en account.arena.net."
+        "body": "Tu clave de API se guarda solo en este dispositivo, en el almacenamiento privado de la app, y queda fuera de las copias de seguridad automáticas de Android y de las transferencias entre dispositivos. Solo se envía a la API oficial de Guild Wars 2 (api.guildwars2.com), para leer la información de la cuenta que permiten sus permisos, y nunca al desarrollador ni a nadie más. Cuando eliges Ajustes > Tus datos > Exportar, el archivo que guardas incluye tus cuentas con sus claves, para llevarlas a otro teléfono: guarda ese archivo en privado. Quita la cuenta en la app para borrar la clave, y revócala cuando quieras en account.arena.net."
       },
       {
         "title": "Qué recoge la app",
-        "body": "Nada. No hay registro, ni analíticas, ni anuncios, ni rastreo, ni informes de fallos. Tus listas de seguimiento, objetivos, ajustes e imágenes se quedan en este dispositivo y se borran al desinstalar la app."
+        "body": "Nada. No hay registro, ni analíticas, ni publicidad, ni seguimiento, ni informes de fallos. Tus listas de seguimiento, objetivos, ajustes e imágenes se quedan en este dispositivo y se borran al desinstalar la app, salvo que tú mismo los exportes a un archivo que guardes."
       },
       {
         "title": "Servicios a los que se conecta la app",
-        "body": "Solo los servicios de ArenaNet (la API de Guild Wars 2 y sus servidores de imágenes y de mapas) y la wiki oficial de Guild Wars 2, para imágenes y algunos datos del juego. Como con cualquier web, estos servicios ven la dirección IP de tu dispositivo cuando la app los contacta, según sus propias políticas de privacidad."
+        "body": "Los servicios propios de ArenaNet (la API de Guild Wars 2, sus servidores de imágenes y de teselas de mapa, y guildwars2.com para las noticias oficiales); la wiki oficial de Guild Wars 2, para imágenes y algunos datos del juego; el servidor de datos de la app (companionforgw2-live.foundy.works) y su web (companionforgw2.foundy.works), para datos del juego actualizados como eventos, guías y la lista de la tienda de gemas, leídos sin enviar nada sobre ti; GitHub Pages (dewabuanam.github.io), para esta política; y los servidores de descarga de ML Kit de Google, solo si activas la traducción, para obtener los modelos de idioma que luego traducen en el dispositivo. Como cualquier web, estos servicios ven la dirección IP de tu dispositivo cuando la app los contacta, según sus propias políticas de privacidad."
       },
       {
         "title": "Permisos",
-        "body": "Internet, para llegar a los servicios de arriba. Cámara, solo mientras escaneas el código QR de una clave de API: el escaneo se hace en el dispositivo y la imagen no se guarda ni se envía. Notificaciones, alarmas exactas y avisos a pantalla completa, para los recordatorios y alarmas de eventos que actives. Inicio al arrancar, para volver a programar tus recordatorios tras reiniciar. Las imágenes que eliges para un avatar o un personaje se copian al almacenamiento privado de la app, y una escena solo se guarda en tu galería cuando la exportas."
+        "body": "Internet, para llegar a los servicios de arriba. Cámara, solo mientras escaneas el código QR de una clave de API: el escaneo se hace en el dispositivo y la imagen no se guarda ni se envía. Notificaciones, para los recordatorios y alarmas de eventos que actives: alarmas exactas y avisos a pantalla completa en Android, notificaciones programadas en iPhone. En Android, inicio al arrancar, para volver a programar tus recordatorios tras reiniciar. Las imágenes que eliges para un avatar o un personaje se copian al almacenamiento privado de la app, y una escena solo se guarda en tu galería cuando la exportas."
       },
       {
         "title": "Compra de apoyo",
-        "body": "La compra de apoyo única y opcional la gestiona por completo Google Play. El desarrollador nunca ve tus datos de pago: la app solo sabe si la compra está hecha, para desbloquear los temas para quienes apoyan."
+        "body": "La compra de apoyo única y opcional la gestiona por completo Google Play en Android o el App Store en iPhone. El desarrollador nunca ve tus datos de pago: la app solo sabe si la compra está hecha, para desbloquear los temas para quienes apoyan."
       },
       {
         "title": "Menores",
